@@ -1,0 +1,57 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ } 
+ 
+ 
+ 
+ body{
+    background-color: #70FF7E;
+}
+  .website_title{
+    background-color: #001EBD;
+    width: 400px;
+    padding: 25px 0;
+    text-align: center;
+    margin: 31px auto 0;
+    border-radius: 20px;
+
+  }
+
+   .website_title > h1{
+    font-family: Inter;
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+color: white;
+
+   }
+  .red,.yellow,.green{
+    width: 200px;
+    height: 200px;
+    background-color: red;
+    border-radius: 100px;
+  }
+  .container_svetafor{
+    background-color: black;
+    width: 451px;
+    padding: 69px 0;
+    margin: 17px auto 83px;
+    border-radius: 20px;
+  }
+
+  .yellow{
+    margin: 20px 0;
+    border: 5px solid lawngreen;
+    background-color: yellow;
+  }
+   .red{
+    border: 5px solid lawngreen;
+   }
+ .green{
+    border: 5px solid green;
+    background-color: #52f663;
+ }
+
+
